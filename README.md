@@ -23,3 +23,6 @@ langchain-google-genai
 
 ## Add it by
 `uv add -r requirements.txt`
+
+## Create .env and add the api keys then install for jupytr notebook by
+`uv add ipykernel` - it is a kernal just provided to the jupytr notebook
